@@ -1,0 +1,11 @@
+streamlit
+pytest
+gpt4all
+websockets
+torch
+transformers
+tk
+torch
+transformers
+fastapi
+uvicorn
