@@ -73,5 +73,3 @@ modelSelect.addEventListener("change", () => {
 });
 
 window.addEventListener("load", () => textInput.focus());
-
-
